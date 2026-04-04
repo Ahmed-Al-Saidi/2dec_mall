@@ -23,5 +23,4 @@
 </div>
 </body>
 </html>
-<link rel="stylesheet" href="css/style.css">
 </div>
