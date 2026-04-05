@@ -48,7 +48,7 @@
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Ahmed-Al-Aini/2dec_mall.git
+git clone https://github.com/Ahmed-Al-saidi/2dec_mall.git
 
 # 2. Move to your web server directory (e.g., htdocs for XAMPP)
 
